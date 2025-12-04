@@ -1,16 +1,24 @@
-# React + Vite
+# PROYECTO-FINAL-DISEÑO
+Página web relacionada a mercado de fichajes equipos chilenos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+usando react, que corra en su local. App Web REACT + API:
 
-Currently, two official plugins are available:
+- Mínimo autenticación con cifrado básico de contraseña
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Funcionalidad específica de su problemática CRUD básico de datos (Create, Read, Update y Delete).
 
-## React Compiler
+- Multilenguaje obligatorio con .json al menos a 2 idiomas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- multiplataforma, responsive design al menos 3 tamaños (móvil, tablet y desktop)
 
-## Expanding the ESLint configuration
+- algun servicio externo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- alguien que quiera darle a la api de transbank? o otro medio de pago
+
+- chat directo a la api de openAI
+
+- weather
+
+- SSO??
+
+Para correrla, poner en la terminal: npm run dev
